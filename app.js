@@ -53,6 +53,7 @@
 
   function updateChrome() {
     $("#today-label").textContent = formatToday();
+    $("#question-nav-count").textContent = questions.length;
     $("#mistake-nav-count").textContent = questions.filter((q) => recordFor(q.id).wrong > 0 && !recordFor(q.id).mastered).length;
   }
 
@@ -205,6 +206,7 @@
   }
 
   function answerKeySet(question) {
+    if (question.type === "judge") return new Set([question.answer]);
     return new Set(choiceKeys(question.answer));
   }
 
@@ -229,8 +231,8 @@
   }
 
   function explanationHTML(question) {
-    const text = question.explanation || "";
-    return text ? `<div class="answer-explanation">${esc(text)}</div>` : "";
+    const notes = [question.explanation, question.reviewNote].filter(Boolean);
+    return notes.length ? `<div class="answer-explanation">${notes.map((text) => `<p>${esc(text)}</p>`).join("")}</div>` : "";
   }
 
   function renderFeedback(question) {
@@ -354,7 +356,7 @@
     return questions.filter((q) => {
       if (day === 0) return (q.type === "choice" && q.num <= 58) || (q.type === "judge" && q.num <= 8) || q.type === "fill";
       if (day === 1) return (q.type === "choice" && q.num >= 59 && q.num <= 99) || (q.type === "judge" && q.num >= 9);
-      return q.type === "choice" && q.num >= 100;
+      return q.type === "choice" && q.num >= 100 && q.num <= 116;
     });
   }
 
