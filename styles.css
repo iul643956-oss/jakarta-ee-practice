@@ -147,6 +147,10 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
 .options-list { display: grid; gap: 8px; }
 .option-button { min-height: 43px; display: flex; align-items: flex-start; gap: 11px; width: 100%; text-align: left; border: 1px solid #e8ebe6; border-radius: 6px; background: white; padding: 11px 12px; cursor: pointer; transition: border .15s, background .15s; font-size: 11px; line-height: 1.6; }
 .option-button:hover { border-color: #b7cbb9; background: #fcfdfa; }
+.memorize-option { cursor: default; }
+.memorize-option:hover { border-color: #e8ebe6; background: white; }
+.memorize-options { margin-top: 14px; }
+.memorize-feedback { margin-top: 17px; }
 .option-button.selected { border-color: #679276; background: #f1f7f1; }
 .option-button.correct { border-color: #69a17a; background: #f0f7f1; }
 .option-button.incorrect { border-color: #d7877e; background: #fff3f1; }

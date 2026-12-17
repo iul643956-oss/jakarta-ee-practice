@@ -22,16 +22,19 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-1-0",
-    "answer": "争议",
-    "explanation": "JSP、JSON-B、Faces和Web服务都属于Jakarta生态。若教材把“Web应用”和“Web服务”分成不同模块，可能拟选C，但不能据此认定Web服务不属于Jakarta EE。需教师口径。",
+    "answer": "B",
     "topic": "Servlet基础",
-    "reviewNote": "文档录入 B，不能据此否定 JSON-B 属于 Jakarta EE。题目的“Web 应用”边界不清，保留争议，不自动判分。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 1,
       "num": 14,
       "recordedAnswer": "B",
       "previousAnswer": "争议"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 1,
+      "answer": "B"
     }
   },
   {
@@ -66,6 +69,11 @@ window.QUESTION_BANK = [
       "num": 15,
       "recordedAnswer": "B",
       "previousAnswer": "B"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 2,
+      "answer": "B"
     }
   },
   {
@@ -104,6 +112,11 @@ window.QUESTION_BANK = [
       "num": 16,
       "recordedAnswer": "E",
       "previousAnswer": "E"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 3,
+      "answer": "E"
     }
   },
   {
@@ -142,6 +155,11 @@ window.QUESTION_BANK = [
       "num": 17,
       "recordedAnswer": "B、C、D",
       "previousAnswer": "B、C、D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 4,
+      "answer": "B、C、D"
     }
   },
   {
@@ -177,6 +195,11 @@ window.QUESTION_BANK = [
       "num": 1,
       "recordedAnswer": "D",
       "previousAnswer": "B"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 5,
+      "answer": "B"
     }
   },
   {
@@ -211,6 +234,11 @@ window.QUESTION_BANK = [
       "num": 2,
       "recordedAnswer": "B",
       "previousAnswer": "B"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 6,
+      "answer": "B"
     }
   },
   {
@@ -245,6 +273,11 @@ window.QUESTION_BANK = [
       "num": 3,
       "recordedAnswer": "D",
       "previousAnswer": "D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 7,
+      "answer": "D"
     }
   },
   {
@@ -279,6 +312,11 @@ window.QUESTION_BANK = [
       "num": 4,
       "recordedAnswer": "D",
       "previousAnswer": "D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 8,
+      "answer": "D"
     }
   },
   {
@@ -304,16 +342,19 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-9-8",
-    "answer": "争议",
-    "explanation": "HttpServlet继承GenericServlet，间接实现Servlet；B若只是说“实现接口”，技术上成立。只有把B读成“直接implements Servlet”才有问题。",
+    "answer": "B",
     "topic": "Servlet基础",
-    "reviewNote": "文档选 B；HttpServlet 继承 GenericServlet，间接实现 Servlet，B 按字面成立，保留争议。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 2,
       "num": 5,
       "recordedAnswer": "B",
       "previousAnswer": "争议"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 9,
+      "answer": "B"
     }
   },
   {
@@ -356,6 +397,11 @@ window.QUESTION_BANK = [
       "num": 6,
       "recordedAnswer": "D",
       "previousAnswer": "D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 10,
+      "answer": "D"
     }
   },
   {
@@ -390,6 +436,11 @@ window.QUESTION_BANK = [
       "num": 7,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 11,
+      "answer": "C"
     }
   },
   {
@@ -424,6 +475,11 @@ window.QUESTION_BANK = [
       "num": 8,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 12,
+      "answer": "C"
     }
   },
   {
@@ -458,6 +514,11 @@ window.QUESTION_BANK = [
       "num": 9,
       "recordedAnswer": "D",
       "previousAnswer": "D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 13,
+      "answer": "D"
     }
   },
   {
@@ -492,6 +553,11 @@ window.QUESTION_BANK = [
       "num": 10,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 14,
+      "answer": "C"
     }
   },
   {
@@ -517,16 +583,19 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-15-14",
-    "answer": "争议",
-    "explanation": "初始化时通常在init中读取，但初始化之后doGet、doPost等也能通过getServletConfig().getInitParameter读取。",
+    "answer": "C",
     "topic": "Servlet基础",
-    "reviewNote": "文档选 C 是初始化阶段的常见做法，但“只能”错误；初始化后也能读取初始化参数，保留争议。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 2,
       "num": 11,
       "recordedAnswer": "C",
       "previousAnswer": "争议"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 15,
+      "answer": "C"
     }
   },
   {
@@ -565,6 +634,11 @@ window.QUESTION_BANK = [
       "num": 12,
       "recordedAnswer": "B",
       "previousAnswer": "B"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 16,
+      "answer": "B"
     }
   },
   {
@@ -590,16 +664,19 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-17-16",
-    "answer": "争议",
-    "explanation": "跨应用forward并非绝对禁止：容器允许跨上下文访问时可实现。常规同应用forward只有一次客户端请求且地址栏不变；常规重定向会产生新请求。",
+    "answer": "B",
     "topic": "Servlet基础",
-    "reviewNote": "文档选 B 不可靠：转发和重定向都支持相对路径；跨上下文转发还取决于容器设置，保留争议。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 2,
       "num": 13,
       "recordedAnswer": "B",
       "previousAnswer": "争议"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 17,
+      "answer": "B"
     }
   },
   {
@@ -634,6 +711,11 @@ window.QUESTION_BANK = [
       "num": 1,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 18,
+      "answer": "C"
     }
   },
   {
@@ -668,6 +750,11 @@ window.QUESTION_BANK = [
       "num": 2,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 19,
+      "answer": "C"
     }
   },
   {
@@ -702,6 +789,11 @@ window.QUESTION_BANK = [
       "num": 3,
       "recordedAnswer": "A",
       "previousAnswer": "A"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 20,
+      "answer": "A"
     }
   },
   {
@@ -727,16 +819,19 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-21-20",
-    "answer": "争议",
-    "explanation": "include可以包含静态文本和JSP源码。file支持相对当前页面的路径和以/开头的应用根相对路径；后者不是操作系统绝对路径。若D的“绝对路径”指磁盘路径，则D错。",
+    "answer": "D",
     "topic": "JSP与JavaBean",
-    "reviewNote": "文档选 B 不宜直接采用：include 指令可包含 JSP 源码和静态文件；它不等于执行后再包含动态输出，保留争议。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 3,
       "num": 4,
       "recordedAnswer": "B",
       "previousAnswer": "争议"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 21,
+      "answer": "D"
     }
   },
   {
@@ -762,16 +857,19 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-22-21",
-    "answer": "争议",
-    "explanation": "useBean先查找已有Bean；不存在且配置允许时创建，只有新建时才执行标签体。仅声明type等情形不能保证自动创建，但B是在class/模板条件下描述。",
+    "answer": "C",
     "topic": "JSP与JavaBean",
-    "reviewNote": "文档选 B；规范支持通过 class 或 beanName 创建对象，但“模板”含义不明确，保留争议。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 3,
       "num": 5,
       "recordedAnswer": "B",
       "previousAnswer": "争议"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 22,
+      "answer": "C"
     }
   },
   {
@@ -810,6 +908,11 @@ window.QUESTION_BANK = [
       "num": 6,
       "recordedAnswer": "E",
       "previousAnswer": "E"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 23,
+      "answer": "E"
     }
   },
   {
@@ -844,6 +947,11 @@ window.QUESTION_BANK = [
       "num": 7,
       "recordedAnswer": "B",
       "previousAnswer": "B"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 24,
+      "answer": "B"
     }
   },
   {
@@ -871,7 +979,12 @@ window.QUESTION_BANK = [
     "id": "c-25-24",
     "answer": "C",
     "explanation": "request只能读取请求输入；输出由response或JSP的out负责。",
-    "topic": "JSP与JavaBean"
+    "topic": "JSP与JavaBean",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 25,
+      "answer": "C"
+    }
   },
   {
     "type": "choice",
@@ -909,6 +1022,11 @@ window.QUESTION_BANK = [
       "num": 9,
       "recordedAnswer": "B",
       "previousAnswer": "B"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 26,
+      "answer": "B"
     }
   },
   {
@@ -943,6 +1061,11 @@ window.QUESTION_BANK = [
       "num": 10,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 27,
+      "answer": "C"
     }
   },
   {
@@ -977,6 +1100,11 @@ window.QUESTION_BANK = [
       "num": 11,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 28,
+      "answer": "C"
     }
   },
   {
@@ -1002,16 +1130,19 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-29-28",
-    "answer": "B、D",
-    "explanation": "jsp:getProperty只有name与property属性；value、scope都不是它的属性。原单选有问题。",
+    "answer": "B",
     "topic": "JSP与JavaBean",
-    "reviewNote": "B、D 都正确，应按多选练习；getProperty 的属性是 name、property。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 3,
       "num": 12,
       "recordedAnswer": "B、D",
       "previousAnswer": "B、D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 29,
+      "answer": "B"
     }
   },
   {
@@ -1046,6 +1177,11 @@ window.QUESTION_BANK = [
       "num": 13,
       "recordedAnswer": "A",
       "previousAnswer": "A"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 30,
+      "answer": "A"
     }
   },
   {
@@ -1080,6 +1216,11 @@ window.QUESTION_BANK = [
       "num": 14,
       "recordedAnswer": "A",
       "previousAnswer": "A"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 31,
+      "answer": "A"
     }
   },
   {
@@ -1114,6 +1255,11 @@ window.QUESTION_BANK = [
       "num": 15,
       "recordedAnswer": "D",
       "previousAnswer": "D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 32,
+      "answer": "D"
     }
   },
   {
@@ -1148,6 +1294,11 @@ window.QUESTION_BANK = [
       "num": 16,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 33,
+      "answer": "C"
     }
   },
   {
@@ -1182,6 +1333,11 @@ window.QUESTION_BANK = [
       "num": 17,
       "recordedAnswer": "A",
       "previousAnswer": "A"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 34,
+      "answer": "A"
     }
   },
   {
@@ -1216,6 +1372,11 @@ window.QUESTION_BANK = [
       "num": 18,
       "recordedAnswer": "A",
       "previousAnswer": "A"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 35,
+      "answer": "A"
     }
   },
   {
@@ -1250,6 +1411,11 @@ window.QUESTION_BANK = [
       "num": 19,
       "recordedAnswer": "A",
       "previousAnswer": "A"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 36,
+      "answer": "A"
     }
   },
   {
@@ -1275,16 +1441,19 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-37-36",
-    "answer": "A、C",
-    "explanation": "标准getter存在时，jsp:getProperty与Java表达式user.getLoginName()都能取值；原单选不唯一。",
+    "answer": "A",
     "topic": "JSP与JSTL",
-    "reviewNote": "文档只选 A 不完整：存在标准 getter 时，A 标签与 C 脚本表达式均可读取属性。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 3,
       "num": 20,
       "recordedAnswer": "A",
       "previousAnswer": "A、C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 37,
+      "answer": "A"
     }
   },
   {
@@ -1319,6 +1488,11 @@ window.QUESTION_BANK = [
       "num": 21,
       "recordedAnswer": "B",
       "previousAnswer": "B"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 38,
+      "answer": "B"
     }
   },
   {
@@ -1354,6 +1528,11 @@ window.QUESTION_BANK = [
       "num": 22,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 39,
+      "answer": "C"
     }
   },
   {
@@ -1388,6 +1567,11 @@ window.QUESTION_BANK = [
       "num": 23,
       "recordedAnswer": "D",
       "previousAnswer": "D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 40,
+      "answer": "D"
     }
   },
   {
@@ -1422,6 +1606,11 @@ window.QUESTION_BANK = [
       "num": 1,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 41,
+      "answer": "C"
     }
   },
   {
@@ -1456,6 +1645,11 @@ window.QUESTION_BANK = [
       "num": 2,
       "recordedAnswer": "B",
       "previousAnswer": "B"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 42,
+      "answer": "B"
     }
   },
   {
@@ -1490,6 +1684,11 @@ window.QUESTION_BANK = [
       "num": 1,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 43,
+      "answer": "C"
     }
   },
   {
@@ -1528,6 +1727,11 @@ window.QUESTION_BANK = [
       "num": 2,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 44,
+      "answer": "C"
     }
   },
   {
@@ -1562,6 +1766,11 @@ window.QUESTION_BANK = [
       "num": 3,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 45,
+      "answer": "C"
     }
   },
   {
@@ -1596,6 +1805,11 @@ window.QUESTION_BANK = [
       "num": 4,
       "recordedAnswer": "B",
       "previousAnswer": "B"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 46,
+      "answer": "B"
     }
   },
   {
@@ -1634,6 +1848,11 @@ window.QUESTION_BANK = [
       "num": 5,
       "recordedAnswer": "D",
       "previousAnswer": "D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 47,
+      "answer": "D"
     }
   },
   {
@@ -1668,6 +1887,11 @@ window.QUESTION_BANK = [
       "num": 6,
       "recordedAnswer": "A",
       "previousAnswer": "A"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 48,
+      "answer": "A"
     }
   },
   {
@@ -1693,16 +1917,19 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-49-48",
-    "answer": "争议",
-    "explanation": "session为同一会话跨请求保存状态；D需限定会话未超时/失效、仍识别为同一会话。没有明确的错误项。",
+    "answer": "B",
     "topic": "会话、过滤器与监听器",
-    "reviewNote": "新文档 D 选项被照片裁切，不据此覆盖旧题较完整的文字；仍缺明确错误项，保留争议。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 6,
       "num": 1,
       "recordedAnswer": "D",
       "previousAnswer": "争议"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 49,
+      "answer": "B"
     }
   },
   {
@@ -1737,6 +1964,11 @@ window.QUESTION_BANK = [
       "num": 2,
       "recordedAnswer": "D",
       "previousAnswer": "D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 50,
+      "answer": "D"
     }
   },
   {
@@ -1771,6 +2003,11 @@ window.QUESTION_BANK = [
       "num": 3,
       "recordedAnswer": "A",
       "previousAnswer": "A"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 51,
+      "answer": "A"
     }
   },
   {
@@ -1805,6 +2042,11 @@ window.QUESTION_BANK = [
       "num": 4,
       "recordedAnswer": "D",
       "previousAnswer": "D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 52,
+      "answer": "D"
     }
   },
   {
@@ -1839,6 +2081,11 @@ window.QUESTION_BANK = [
       "num": 5,
       "recordedAnswer": "D",
       "previousAnswer": "D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 53,
+      "answer": "D"
     }
   },
   {
@@ -1874,6 +2121,11 @@ window.QUESTION_BANK = [
       "num": 6,
       "recordedAnswer": "B",
       "previousAnswer": "B"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 54,
+      "answer": "B"
     }
   },
   {
@@ -1909,6 +2161,11 @@ window.QUESTION_BANK = [
       "num": 7,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 55,
+      "answer": "C"
     }
   },
   {
@@ -1947,6 +2204,11 @@ window.QUESTION_BANK = [
       "num": 8,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 56,
+      "answer": "C"
     }
   },
   {
@@ -1981,6 +2243,11 @@ window.QUESTION_BANK = [
       "num": 9,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 57,
+      "answer": "C"
     }
   },
   {
@@ -2015,6 +2282,11 @@ window.QUESTION_BANK = [
       "num": 10,
       "recordedAnswer": "B",
       "previousAnswer": "B"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 58,
+      "answer": "B"
     }
   },
   {
@@ -2049,6 +2321,11 @@ window.QUESTION_BANK = [
       "num": 1,
       "recordedAnswer": "A",
       "previousAnswer": "A"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 59,
+      "answer": "A"
     }
   },
   {
@@ -2083,6 +2360,11 @@ window.QUESTION_BANK = [
       "num": 2,
       "recordedAnswer": "D",
       "previousAnswer": "D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 60,
+      "answer": "D"
     }
   },
   {
@@ -2117,6 +2399,11 @@ window.QUESTION_BANK = [
       "num": 3,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 61,
+      "answer": "C"
     }
   },
   {
@@ -2151,6 +2438,11 @@ window.QUESTION_BANK = [
       "num": 4,
       "recordedAnswer": "A",
       "previousAnswer": "A"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 62,
+      "answer": "A"
     }
   },
   {
@@ -2185,6 +2477,11 @@ window.QUESTION_BANK = [
       "num": 1,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 63,
+      "answer": "C"
     }
   },
   {
@@ -2219,6 +2516,11 @@ window.QUESTION_BANK = [
       "num": 2,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 64,
+      "answer": "C"
     }
   },
   {
@@ -2253,6 +2555,11 @@ window.QUESTION_BANK = [
       "num": 3,
       "recordedAnswer": "B",
       "previousAnswer": "B"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 65,
+      "answer": "B"
     }
   },
   {
@@ -2287,6 +2594,11 @@ window.QUESTION_BANK = [
       "num": 4,
       "recordedAnswer": "A",
       "previousAnswer": "A"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 66,
+      "answer": "A"
     }
   },
   {
@@ -2321,6 +2633,11 @@ window.QUESTION_BANK = [
       "num": 5,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 67,
+      "answer": "C"
     }
   },
   {
@@ -2355,6 +2672,11 @@ window.QUESTION_BANK = [
       "num": 1,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 68,
+      "answer": "C"
     }
   },
   {
@@ -2389,6 +2711,11 @@ window.QUESTION_BANK = [
       "num": 2,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 69,
+      "answer": "C"
     }
   },
   {
@@ -2423,6 +2750,11 @@ window.QUESTION_BANK = [
       "num": 3,
       "recordedAnswer": "D",
       "previousAnswer": "D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 70,
+      "answer": "D"
     }
   },
   {
@@ -2457,6 +2789,11 @@ window.QUESTION_BANK = [
       "num": 1,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 71,
+      "answer": "C"
     }
   },
   {
@@ -2482,8 +2819,7 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-72-71",
-    "answer": "A",
-    "explanation": "AJAX不保证降低服务器并发压力，频繁轮询反而可能增加压力。",
+    "answer": "D",
     "topic": "文件上传与AJAX",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
@@ -2491,6 +2827,11 @@ window.QUESTION_BANK = [
       "num": 2,
       "recordedAnswer": "A",
       "previousAnswer": "A"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 72,
+      "answer": "D"
     }
   },
   {
@@ -2525,6 +2866,11 @@ window.QUESTION_BANK = [
       "num": 3,
       "recordedAnswer": "B",
       "previousAnswer": "B"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 73,
+      "answer": "B"
     }
   },
   {
@@ -2559,6 +2905,11 @@ window.QUESTION_BANK = [
       "num": 4,
       "recordedAnswer": "C",
       "previousAnswer": "C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 74,
+      "answer": "C"
     }
   },
   {
@@ -2584,16 +2935,19 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-75-74",
-    "answer": "争议",
-    "explanation": "JSON对象键同样能表达含义，不能绝对说“不能自描述”；标准XML DOM不能直接解析JSON，通常JSON.parse解析JSON。JSON往往更紧凑，标准JSON不支持注释。",
+    "answer": "B",
     "topic": "文件上传与AJAX",
-    "reviewNote": "教材通常拟选 C，指标准 XML DOM 不能直接解析 JSON；“自描述”和体积比较都缺少严格限定，旧答案 B、C 也过于确定，改为争议。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 10,
       "num": 5,
       "recordedAnswer": "C",
       "previousAnswer": "B、C"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 75,
+      "answer": "B"
     }
   },
   {
@@ -2628,6 +2982,11 @@ window.QUESTION_BANK = [
       "num": 6,
       "recordedAnswer": "D",
       "previousAnswer": "D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 76,
+      "answer": "D"
     }
   },
   {
@@ -2667,6 +3026,11 @@ window.QUESTION_BANK = [
       "num": 7,
       "recordedAnswer": "D",
       "previousAnswer": "D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 77,
+      "answer": "D"
     }
   },
   {
@@ -2701,6 +3065,11 @@ window.QUESTION_BANK = [
       "num": 1,
       "recordedAnswer": "B",
       "previousAnswer": "B"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 78,
+      "answer": "B"
     }
   },
   {
@@ -2736,6 +3105,11 @@ window.QUESTION_BANK = [
       "num": 2,
       "recordedAnswer": "B",
       "previousAnswer": "B"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 79,
+      "answer": "B"
     }
   },
   {
@@ -2771,6 +3145,11 @@ window.QUESTION_BANK = [
       "num": 3,
       "recordedAnswer": "A",
       "previousAnswer": "A"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 80,
+      "answer": "A"
     }
   },
   {
@@ -2796,16 +3175,19 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-81-80",
-    "answer": "条件题",
-    "explanation": "必须在两次startAsync之间发生合适的异步dispatch；规范说同一请求得到同一AsyncContext，不能推导出允许连续调用。C可能是教材拟答，但遗漏关键前提。",
+    "answer": "C",
     "topic": "异步IO与WebSocket",
-    "reviewNote": "文档 C 省略前提：同一异步周期内连续 startAsync 可抛 IllegalStateException；合法重新启动才会复用 AsyncContext，保留条件题。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 11,
       "num": 4,
       "recordedAnswer": "C",
       "previousAnswer": "条件题"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 81,
+      "answer": "C"
     }
   },
   {
@@ -2844,6 +3226,11 @@ window.QUESTION_BANK = [
       "num": 5,
       "recordedAnswer": "B",
       "previousAnswer": "B"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 82,
+      "answer": "B"
     }
   },
   {
@@ -2878,6 +3265,11 @@ window.QUESTION_BANK = [
       "num": 6,
       "recordedAnswer": "D",
       "previousAnswer": "D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 83,
+      "answer": "D"
     }
   },
   {
@@ -2912,6 +3304,11 @@ window.QUESTION_BANK = [
       "num": 7,
       "recordedAnswer": "D",
       "previousAnswer": "D"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 84,
+      "answer": "D"
     }
   },
   {
@@ -2937,16 +3334,19 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-85-84",
-    "answer": "A、B",
-    "explanation": "WriteListener有onWritePossible和onError；原单选不唯一。",
+    "answer": "A",
     "topic": "异步IO与WebSocket",
-    "reviewNote": "文档只选 A 不完整，A、B 都属于 WriteListener，按多选练习。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 11,
       "num": 8,
       "recordedAnswer": "A",
       "previousAnswer": "A、B"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 85,
+      "answer": "A"
     }
   },
   {
@@ -2974,7 +3374,12 @@ window.QUESTION_BANK = [
     "id": "c-86-85",
     "answer": "D",
     "explanation": "WebSocket不是普通Socket API的同一规范；其线协议由IETF规定，浏览器API与Jakarta服务端API分别定义。“HTML5技术”常用来泛称相关Web技术。",
-    "topic": "异步IO与WebSocket"
+    "topic": "异步IO与WebSocket",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 86,
+      "answer": "D"
+    }
   },
   {
     "type": "choice",
@@ -2999,9 +3404,13 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-87-86",
-    "answer": "B、D",
-    "explanation": "WebSocket典型地用HTTP握手升级，之后为双向消息通信，不是HTTP请求/响应轮询；说与HTTP完全无关也错。",
-    "topic": "异步IO与WebSocket"
+    "answer": "D",
+    "topic": "异步IO与WebSocket",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 87,
+      "answer": "D"
+    }
   },
   {
     "type": "choice",
@@ -3028,7 +3437,12 @@ window.QUESTION_BANK = [
     "id": "c-88-87",
     "answer": "C",
     "explanation": "默认通常为每个连接创建端点实例，不是所有用户共用一个单例；自定义配置可改变实例策略。",
-    "topic": "异步IO与WebSocket"
+    "topic": "异步IO与WebSocket",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 88,
+      "answer": "C"
+    }
   },
   {
     "type": "choice",
@@ -3059,7 +3473,12 @@ window.QUESTION_BANK = [
     "id": "c-89-88",
     "answer": "D",
     "explanation": "JS WebSocket事件有open、message、error、close，没有ready。",
-    "topic": "异步IO与WebSocket"
+    "topic": "异步IO与WebSocket",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 89,
+      "answer": "D"
+    }
   },
   {
     "type": "choice",
@@ -3086,7 +3505,12 @@ window.QUESTION_BANK = [
     "id": "c-90-89",
     "answer": "B",
     "explanation": "HTTP/2典型特性为二进制分帧、多路复用、头部压缩、协议层服务器推送。非阻塞IO是实现方式，不是HTTP/2专属协议特性。",
-    "topic": "异步IO与WebSocket"
+    "topic": "异步IO与WebSocket",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 90,
+      "answer": "B"
+    }
   },
   {
     "type": "choice",
@@ -3111,9 +3535,13 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-91-90",
-    "answer": "A、D",
-    "explanation": "Tomcat 10.1已没有BIO与APR连接器实现。仍有NIO、NIO2；AJP是受支持的连接器协议。移除APR连接器不等于完全移除Tomcat Native/OpenSSL支持。",
-    "topic": "异步IO与WebSocket"
+    "answer": "A",
+    "topic": "异步IO与WebSocket",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 91,
+      "answer": "A"
+    }
   },
   {
     "type": "choice",
@@ -3138,9 +3566,13 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-92-91",
-    "answer": "争议",
-    "explanation": "推送可在处理页面请求时发起，不是必须等待空闲，也不保证减压。Tomcat实现不只笼统的“NIO”一种名称，NIO2也应考虑。浏览器支持与协议定义必须分开。",
-    "topic": "异步IO与WebSocket"
+    "answer": "C",
+    "topic": "异步IO与WebSocket",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 92,
+      "answer": "C"
+    }
   },
   {
     "type": "choice",
@@ -3167,7 +3599,12 @@ window.QUESTION_BANK = [
     "id": "c-93-92",
     "answer": "D",
     "explanation": "push可能涉及资源处理与调度，不能保证对其他代码速度没有任何影响；newPushBuilder也可能返回null。",
-    "topic": "异步IO与WebSocket"
+    "topic": "异步IO与WebSocket",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 93,
+      "answer": "D"
+    }
   },
   {
     "type": "choice",
@@ -3194,7 +3631,12 @@ window.QUESTION_BANK = [
     "id": "c-94-93",
     "answer": "C",
     "explanation": "jakarta.json.Json属于JSON-P，主要构建/解析JSON结构，不直接提供JSON-B式自动POJO绑定；手工映射当然可以转换，不能绝对说JSON-P不能转换Java对象。",
-    "topic": "JSON-B与JSON-P"
+    "topic": "JSON-B与JSON-P",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 94,
+      "answer": "C"
+    }
   },
   {
     "type": "choice",
@@ -3225,7 +3667,12 @@ window.QUESTION_BANK = [
     "id": "c-95-94",
     "answer": "D",
     "explanation": "Jackson不是JSON-B/JSON-P的必需依赖；javax.json 1.1.4与jakarta.json 2.1的包名不兼容，不能替代Jakarta JSON-P提供者。还需相容的实现，如Yasson及JSON-P提供者。",
-    "topic": "JSON-B与JSON-P"
+    "topic": "JSON-B与JSON-P",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 95,
+      "answer": "D"
+    }
   },
   {
     "type": "choice",
@@ -3254,9 +3701,13 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-96-95",
-    "answer": "C、E",
-    "explanation": "JsonbBuilder和Jsonb不能直接new；A是标准用法，B通过指定提供者构建；D只有在自定义构建器是完整有效实现时才成立。",
-    "topic": "JSON-B与JSON-P"
+    "answer": "E",
+    "topic": "JSON-B与JSON-P",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 96,
+      "answer": "E"
+    }
   },
   {
     "type": "choice",
@@ -3283,7 +3734,12 @@ window.QUESTION_BANK = [
     "id": "c-97-96",
     "answer": "D",
     "explanation": "Reader是输入方向，用fromJson；序列化输出用toJson，输出目标可为Writer等。",
-    "topic": "JSON-B与JSON-P"
+    "topic": "JSON-B与JSON-P",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 97,
+      "answer": "D"
+    }
   },
   {
     "type": "choice",
@@ -3308,9 +3764,13 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-98-97",
-    "answer": "争议",
-    "explanation": "没有标准@JsonbDoubleFormat；@JsonbNumberFormat、@JsonbDateFormat控制值格式，@JsonbProperty控制属性名。若严格问“数值/日期格式化”，D也不是格式注解。",
-    "topic": "JSON-B与JSON-P"
+    "answer": "D",
+    "topic": "JSON-B与JSON-P",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 98,
+      "answer": "D"
+    }
   },
   {
     "type": "choice",
@@ -3337,7 +3797,12 @@ window.QUESTION_BANK = [
     "id": "c-99-98",
     "answer": "B",
     "explanation": "日期格式方法需要两个参数：withDateFormat(String, Locale)，不存在题中的单参数签名。",
-    "topic": "JSON-B与JSON-P"
+    "topic": "JSON-B与JSON-P",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 99,
+      "answer": "B"
+    }
   },
   {
     "type": "choice",
@@ -3362,9 +3827,13 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-100-99",
-    "answer": "D",
-    "explanation": "Faces采用基于组件、事件驱动的模型，同时也遵循MVC架构；问编程模型拟选D，不能把B作为技术错误。",
-    "topic": "JSF"
+    "answer": "B",
+    "topic": "JSF",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 100,
+      "answer": "B"
+    }
   },
   {
     "type": "choice",
@@ -3393,9 +3862,13 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-101-100",
-    "answer": "争议",
-    "explanation": "标准常见概念包括动作、值改变、阶段、系统事件等；immediate是影响事件处理阶段的属性，不能简单当成独立事件类型。“应用请求事件”也不是这里的标准类型名。需教材口径。",
-    "topic": "JSF"
+    "answer": "B",
+    "topic": "JSF",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 101,
+      "answer": "B"
+    }
   },
   {
     "type": "choice",
@@ -3422,7 +3895,12 @@ window.QUESTION_BANK = [
     "id": "c-102-101",
     "answer": "B",
     "explanation": "FacesServlet是Faces的核心Servlet控制器。DispatcherServlet属于Spring MVC。",
-    "topic": "JSF"
+    "topic": "JSF",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 102,
+      "answer": "B"
+    }
   },
   {
     "type": "choice",
@@ -3449,7 +3927,12 @@ window.QUESTION_BANK = [
     "id": "c-103-102",
     "answer": "C",
     "explanation": "推荐Facelets视图，通常使用.xhtml扩展名。",
-    "topic": "JSF"
+    "topic": "JSF",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 103,
+      "answer": "C"
+    }
   },
   {
     "type": "choice",
@@ -3478,9 +3961,13 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-104-103",
-    "answer": "B",
-    "explanation": "ProjectStage的标准值为Development、UnitTest、SystemTest、Production，没有Deployment。",
-    "topic": "JSF"
+    "answer": "D",
+    "topic": "JSF",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 104,
+      "answer": "D"
+    }
   },
   {
     "type": "choice",
@@ -3509,9 +3996,13 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-105-104",
-    "answer": "争议",
-    "explanation": "HTML 4并非“很多浏览器支持性不好”；XHTML空元素可自闭合，不能把“成对”机械理解为必须写两段标签。扩展还要遵循命名空间及宿主环境规则。",
-    "topic": "JSF"
+    "answer": "C",
+    "topic": "JSF",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 105,
+      "answer": "C"
+    }
   },
   {
     "type": "choice",
@@ -3542,7 +4033,12 @@ window.QUESTION_BANK = [
     "id": "c-106-105",
     "answer": "B",
     "explanation": "常用提交按钮标签是h:commandButton，没有标准h:submit。",
-    "topic": "JSF"
+    "topic": "JSF",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 106,
+      "answer": "B"
+    }
   },
   {
     "type": "choice",
@@ -3567,9 +4063,13 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-107-106",
-    "answer": "C（旧版）",
-    "explanation": "传统Faces ManagedBean要求顶层类等条件，不能用静态内部类满足其规定。Faces 4.0已移除旧式@ManagedBean管理机制，现代写法用CDI @Named及对应scope；其构造规则也不能一概套用旧题。",
-    "topic": "JSF"
+    "answer": "C",
+    "topic": "JSF",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 107,
+      "answer": "C"
+    }
   },
   {
     "type": "choice",
@@ -3602,9 +4102,13 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-108-107",
-    "answer": "C（旧版）",
-    "explanation": "传统Faces Managed Bean scope不包含此处的Singleton。CDI/@Singleton等概念属于另一套管理机制，不能混答。NoneScoped也属于旧Faces机制。",
-    "topic": "JSF"
+    "answer": "C",
+    "topic": "JSF",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 108,
+      "answer": "C"
+    }
   },
   {
     "type": "choice",
@@ -3629,9 +4133,13 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-109-108",
-    "answer": "争议",
-    "explanation": "#{...}可访问Bean属性、调用方法，也可访问请求域属性，如#{requestScope.user.name}；并非只能访问Managed Bean。",
-    "topic": "JSF"
+    "answer": "C",
+    "topic": "JSF",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 109,
+      "answer": "C"
+    }
   },
   {
     "type": "choice",
@@ -3658,7 +4166,12 @@ window.QUESTION_BANK = [
     "id": "c-110-109",
     "answer": "C",
     "explanation": "FacesContext与当前请求处理相关，不是所有用户共享的单例；通常由getCurrentInstance取得当前实例。",
-    "topic": "JSF"
+    "topic": "JSF",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 110,
+      "answer": "C"
+    }
   },
   {
     "type": "choice",
@@ -3685,7 +4198,12 @@ window.QUESTION_BANK = [
     "id": "c-111-110",
     "answer": "B",
     "explanation": "conn.prepareStatement(sql)，注意prepare与prepared的拼写区别。",
-    "topic": "JDBC"
+    "topic": "JDBC",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 111,
+      "answer": "B"
+    }
   },
   {
     "type": "choice",
@@ -3712,7 +4230,12 @@ window.QUESTION_BANK = [
     "id": "c-112-111",
     "answer": "B",
     "explanation": "executeUpdate返回int更新计数；execute返回boolean表示首个结果是否ResultSet，不是执行成功与否。",
-    "topic": "JDBC"
+    "topic": "JDBC",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 112,
+      "answer": "B"
+    }
   },
   {
     "type": "choice",
@@ -3739,7 +4262,12 @@ window.QUESTION_BANK = [
     "id": "c-113-112",
     "answer": "A",
     "explanation": "零行查询返回空ResultSet，不是null；rs.next()返回false。读取字段前先next。",
-    "topic": "JDBC"
+    "topic": "JDBC",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 113,
+      "answer": "A"
+    }
   },
   {
     "type": "choice",
@@ -3764,9 +4292,13 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-114-113",
-    "answer": "B、C",
-    "explanation": "JDBC列编号从1开始，也可用列标签\"name\"读取。原单选不唯一。",
-    "topic": "JDBC"
+    "answer": "C",
+    "topic": "JDBC",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 114,
+      "answer": "C"
+    }
   },
   {
     "type": "choice",
@@ -3791,9 +4323,13 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "c-115-114",
-    "answer": "A、B、C、D",
-    "explanation": "JDBC可以向数据库提交其支持的DDL、DCL、DML、DQL等语句。原文附“答案D”错误；具体能否执行还受数据库方言和权限影响。",
-    "topic": "JDBC"
+    "answer": "D",
+    "topic": "JDBC",
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 115,
+      "answer": "D"
+    }
   },
   {
     "type": "judge",
@@ -3810,16 +4346,19 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "j-1-115",
-    "answer": "对",
-    "explanation": "",
+    "answer": "错",
     "topic": "JSP与JSTL",
-    "reviewNote": "纠正旧答案为“对”：JSP 3.1 §2.1 明确 EL 对两种写法的解析和求值方式相同；JSP 中仍有立即/延迟求值与使用位置限制，不能处处互换。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 4,
       "num": 3,
       "recordedAnswer": "对",
       "previousAnswer": "错"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 1,
+      "answer": "错"
     }
   },
   {
@@ -3846,6 +4385,11 @@ window.QUESTION_BANK = [
       "num": 4,
       "recordedAnswer": "错",
       "previousAnswer": "错"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 2,
+      "answer": "错"
     }
   },
   {
@@ -3873,6 +4417,11 @@ window.QUESTION_BANK = [
       "num": 5,
       "recordedAnswer": "对",
       "previousAnswer": "对"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 3,
+      "answer": "对"
     }
   },
   {
@@ -3899,6 +4448,11 @@ window.QUESTION_BANK = [
       "num": 6,
       "recordedAnswer": "对",
       "previousAnswer": "对"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 4,
+      "answer": "对"
     }
   },
   {
@@ -3926,6 +4480,11 @@ window.QUESTION_BANK = [
       "num": 7,
       "recordedAnswer": "对",
       "previousAnswer": "对"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 5,
+      "answer": "对"
     }
   },
   {
@@ -3952,6 +4511,11 @@ window.QUESTION_BANK = [
       "num": 8,
       "recordedAnswer": "对",
       "previousAnswer": "对"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 6,
+      "answer": "对"
     }
   },
   {
@@ -3978,6 +4542,11 @@ window.QUESTION_BANK = [
       "num": 9,
       "recordedAnswer": "错",
       "previousAnswer": "错"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 7,
+      "answer": "错"
     }
   },
   {
@@ -4004,6 +4573,11 @@ window.QUESTION_BANK = [
       "num": 10,
       "recordedAnswer": "对",
       "previousAnswer": "对"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 8,
+      "answer": "对"
     }
   },
   {
@@ -4021,16 +4595,19 @@ window.QUESTION_BANK = [
       }
     ],
     "id": "j-9-123",
-    "answer": "错",
-    "explanation": "",
+    "answer": "对",
     "topic": "会话、过滤器与监听器",
-    "reviewNote": "纠正旧答案为“错”：规范按每个 filter 声明、每个 JVM 创建实例；同类多次声明可有多个实例，并非全局唯一的单例。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 7,
       "num": 5,
       "recordedAnswer": "对",
       "previousAnswer": "对"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 9,
+      "answer": "对"
     }
   },
   {
@@ -4057,6 +4634,11 @@ window.QUESTION_BANK = [
       "num": 6,
       "recordedAnswer": "错",
       "previousAnswer": "错"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 10,
+      "answer": "错"
     }
   },
   {
@@ -4084,6 +4666,11 @@ window.QUESTION_BANK = [
       "num": 6,
       "recordedAnswer": "对",
       "previousAnswer": "对"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 11,
+      "answer": "对"
     }
   },
   {
@@ -4110,6 +4697,11 @@ window.QUESTION_BANK = [
       "num": 7,
       "recordedAnswer": "对",
       "previousAnswer": "对"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 12,
+      "answer": "对"
     }
   },
   {
@@ -4137,6 +4729,11 @@ window.QUESTION_BANK = [
       "num": 4,
       "recordedAnswer": "错",
       "previousAnswer": "对"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 13,
+      "answer": "对"
     }
   },
   {
@@ -4164,6 +4761,11 @@ window.QUESTION_BANK = [
       "num": 8,
       "recordedAnswer": "对",
       "previousAnswer": "对"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 14,
+      "answer": "对"
     }
   },
   {
@@ -4191,6 +4793,11 @@ window.QUESTION_BANK = [
       "num": 9,
       "recordedAnswer": "错",
       "previousAnswer": "错"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 15,
+      "answer": "错"
     }
   },
   {
@@ -4199,8 +4806,7 @@ window.QUESTION_BANK = [
     "stem": "Jakarta EE 10 中的 Servlet 版本是______，对应的 Web 服务器应该选择______。",
     "options": [],
     "id": "f-1-130",
-    "answer": "Servlet 6.0；Tomcat 10.1",
-    "explanation": "",
+    "answer": "6.0　Tomcat 10.1",
     "topic": "综合架构",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
@@ -4208,6 +4814,11 @@ window.QUESTION_BANK = [
       "num": 1,
       "recordedAnswer": "Servlet 6.0；Tomcat 10.1",
       "previousAnswer": "Servlet 6.0；Tomcat 10.1"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 1,
+      "answer": "6.0　Tomcat 10.1"
     }
   },
   {
@@ -4226,6 +4837,11 @@ window.QUESTION_BANK = [
       "num": 2,
       "recordedAnswer": "Jakarta Enterprise Edition（Jakarta 企业版）",
       "previousAnswer": "Enterprise Edition"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 2,
+      "answer": "Enterprise Edition"
     }
   },
   {
@@ -4234,16 +4850,19 @@ window.QUESTION_BANK = [
     "stem": "Jakarta EE 与 Java SE 项目的主要区别是：Java SE 采用 C/S 模式，程序运行在客户端；而 Jakarta EE 采用 B/S 模式，程序运行在______。",
     "options": [],
     "id": "f-3-132",
-    "answer": "服务器端",
-    "explanation": "",
+    "answer": "服务器（服务端）",
     "topic": "综合架构",
-    "reviewNote": "按教材 B/S 场景填服务器端；Java SE 本身不限定 C/S，也可用于服务器程序。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 1,
       "num": 3,
       "recordedAnswer": "服务器",
       "previousAnswer": "服务器端"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 3,
+      "answer": "服务器（服务端）"
     }
   },
   {
@@ -4252,16 +4871,19 @@ window.QUESTION_BANK = [
     "stem": "Jakarta EE 文档应该从网站______下载，Tomcat 应该从网站______下载。",
     "options": [],
     "id": "f-4-133",
-    "answer": "jakarta.ee；tomcat.apache.org",
-    "explanation": "",
+    "answer": "jakarta.ee　tomcat.apache.org",
     "topic": "综合架构",
-    "reviewNote": "文档未作答，保留已核实的官方网站：jakarta.ee、tomcat.apache.org。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 1,
       "num": 4,
       "recordedAnswer": "（图片未作答，题号前打了“×”）",
       "previousAnswer": "jakarta.ee；tomcat.apache.org"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 4,
+      "answer": "jakarta.ee　tomcat.apache.org"
     }
   },
   {
@@ -4279,6 +4901,11 @@ window.QUESTION_BANK = [
       "num": 5,
       "recordedAnswer": "webapps",
       "previousAnswer": "webapps"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 5,
+      "answer": "webapps"
     }
   },
   {
@@ -4296,6 +4923,11 @@ window.QUESTION_BANK = [
       "num": 6,
       "recordedAnswer": "work",
       "previousAnswer": "work"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 6,
+      "answer": "work"
     }
   },
   {
@@ -4313,6 +4945,11 @@ window.QUESTION_BANK = [
       "num": 7,
       "recordedAnswer": "8080",
       "previousAnswer": "8080"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 7,
+      "answer": "8080"
     }
   },
   {
@@ -4321,16 +4958,19 @@ window.QUESTION_BANK = [
     "stem": "Jakarta EE 10 核心架构图，体现的最重要的思想是______与______的关系。",
     "options": [],
     "id": "f-8-137",
-    "answer": "组件；容器（待课件核对）",
-    "explanation": "",
+    "answer": "客户端　服务器",
     "topic": "综合架构",
-    "reviewNote": "组件与容器是合理概念答案，但未提供课本架构图，仍需对照原图确认该填空的指定用语。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 1,
       "num": 8,
       "recordedAnswer": "组件；容器",
       "previousAnswer": "组件；容器（待课件核对）"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 8,
+      "answer": "客户端　服务器"
     }
   },
   {
@@ -4339,16 +4979,19 @@ window.QUESTION_BANK = [
     "stem": "JSP 页面的运行结果是______。",
     "options": [],
     "id": "f-9-138",
-    "answer": "HTML页面/发送给客户端的响应内容",
-    "explanation": "",
+    "answer": "HTML 页面（浏览器可识别的网页）",
     "topic": "综合架构",
-    "reviewNote": "教材常见答案为 HTML 页面；技术上 JSP 也能生成 XML 等其他响应内容。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 1,
       "num": 9,
       "recordedAnswer": "HTML 页面",
       "previousAnswer": "HTML页面/发送给客户端的响应内容"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 9,
+      "answer": "HTML 页面（浏览器可识别的网页）"
     }
   },
   {
@@ -4357,16 +5000,19 @@ window.QUESTION_BANK = [
     "stem": "Jakarta EE 10 最主要的开发架构是______架构与______架构。",
     "options": [],
     "id": "f-10-139",
-    "answer": "待核对课本原图（本次文档：B/S；MVC）",
-    "explanation": "",
+    "answer": "Servlet 控制器　JSP 视图",
     "topic": "综合架构",
-    "reviewNote": "本次文档写 B/S、MVC，旧整理写 MVC、三层；这些属于不同分类维度，规范不规定该教材填空，待核对课本原图或教师答案。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 1,
       "num": 10,
       "recordedAnswer": "B/S；MVC",
       "previousAnswer": "MVC；三层（待课件核对）"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 10,
+      "answer": "Servlet 控制器　JSP 视图"
     }
   },
   {
@@ -4385,6 +5031,11 @@ window.QUESTION_BANK = [
       "num": 11,
       "recordedAnswer": "TCP",
       "previousAnswer": "TCP"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 11,
+      "answer": "TCP"
     }
   },
   {
@@ -4393,8 +5044,7 @@ window.QUESTION_BANK = [
     "stem": "JSP 的本质是特殊的 Servlet，它与 Servlet 的定位不同，Servlet 的定位是______，而 JSP 的定位是______。",
     "options": [],
     "id": "f-12-141",
-    "answer": "控制器/请求处理；视图/页面展示",
-    "explanation": "",
+    "answer": "逻辑控制（控制器）　页面显示（视图）",
     "topic": "综合架构",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
@@ -4402,6 +5052,11 @@ window.QUESTION_BANK = [
       "num": 12,
       "recordedAnswer": "控制器；视图",
       "previousAnswer": "控制器/请求处理；视图/页面展示"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 12,
+      "answer": "逻辑控制（控制器）　页面显示（视图）"
     }
   },
   {
@@ -4410,16 +5065,19 @@ window.QUESTION_BANK = [
     "stem": "Jakarta EE 是 ______ 的产品。",
     "options": [],
     "id": "f-13-142",
-    "answer": "Eclipse 基金会（Eclipse Foundation）",
-    "explanation": "",
+    "answer": "Oracle（原 Sun 公司）",
     "topic": "综合架构",
-    "reviewNote": "新文档没有“公司”二字，采用其题干并填 Eclipse 基金会；Jakarta EE 是社区规范体系，不是某一家公司的私有产品。",
     "textbook": {
       "document": "JakartaWeb应用开发技术_习题分类整理.docx",
       "chapter": 1,
       "num": 13,
       "recordedAnswer": "Eclipse 基金会",
       "previousAnswer": "无单一公司答案；由Eclipse Foundation社区治理"
+    },
+    "teacherAnswer": {
+      "document": "Jakarta Web应用开发技术-课后习题整理(2).docx",
+      "number": 13,
+      "answer": "Oracle（原 Sun 公司）"
     }
   },
   {

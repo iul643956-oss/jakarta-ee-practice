@@ -55,6 +55,7 @@
     $("#today-label").textContent = formatToday();
     $("#question-nav-count").textContent = questions.length;
     $("#mistake-nav-count").textContent = questions.filter((q) => recordFor(q.id).wrong > 0 && !recordFor(q.id).mastered).length;
+    $("#memorize-mistake-count").textContent = $("#mistake-nav-count").textContent;
   }
 
   function progressForTopic(topic) {
@@ -73,6 +74,8 @@
       practice: "全部题目",
       mistakes: "错题复习",
       reviewSession: "错题重练",
+      memorizeAll: "全题背诵",
+      memorizeMistakes: "错题背诵",
       bookmarks: "我的收藏",
       plan: "三天计划",
       topic: topicFilter || "知识点练习",
@@ -184,10 +187,22 @@
     showAnswer = false;
     fillSelfGrade = null;
     if (targetView) view = targetView;
-    document.querySelectorAll(".nav-item").forEach((button) => button.classList.toggle("active", button.dataset.view === view));
+    document.querySelectorAll(".nav-item").forEach((button) => button.classList.toggle(
+      "active",
+      button.dataset.view === view
+        || (view === "memorizeAll" && button.dataset.startMemorize === "all")
+        || (view === "memorizeMistakes" && button.dataset.startMemorize === "mistakes"),
+    ));
     $("#view-title").textContent = viewLabel(view);
     renderTopicNav();
     renderPage();
+  }
+
+  function beginMemorization(scope) {
+    const ids = scope === "mistakes"
+      ? questions.filter((q) => recordFor(q.id).wrong > 0 && !recordFor(q.id).mastered).map((q) => q.id)
+      : questions.map((q) => q.id);
+    beginSession(ids, scope === "mistakes" ? "memorizeMistakes" : "memorizeAll");
   }
 
   function beginReviewFromList(id) {
@@ -304,6 +319,36 @@
     return `<section class="panel side-card"><h3>题目导航</h3><div class="side-card-sub">${ids.length} 道题 · 点击题号跳转</div><div class="navigator-grid">${grid || `<span class="side-card-sub">暂无题目</span>`}</div></section>`;
   }
 
+  function renderMemorization() {
+    const question = currentQuestion();
+    const title = viewLabel(view);
+    if (!question) {
+      const empty = view === "memorizeMistakes";
+      return `<div class="page-heading"><div><div class="eyebrow">${title}</div><h1>${title}</h1><p>${empty ? "目前没有待复习错题。" : "题库中还没有题目。"}</p></div></div>
+        <div class="panel practice-empty"><div class="empty-state"><span class="empty-mark">${empty ? "✓" : "⌕"}</span><strong>${empty ? "错题背诵已完成" : "题库为空"}</strong>${empty ? "答错的题目会出现在错题复习中。" : ""}</div></div>`;
+    }
+    const typeLabel = { choice: "选择题", judge: "判断题", fill: "填空题" }[question.type];
+    const displayNum = question.type === "choice" ? question.num : question.type === "judge" ? `判断 ${question.num}` : `填空 ${question.num}`;
+    const options = question.options?.length
+      ? `<div class="options-list memorize-options">${question.options.map((option) => `<div class="option-button memorize-option ${showAnswer && answerKeySet(question).has(option.key) ? "correct" : ""}"><span class="option-key">${esc(option.key)}</span><span class="option-text">${esc(option.text)}</span></div>`).join("")}</div>`
+      : "";
+    const answer = showAnswer ? `<div class="feedback neutral memorize-feedback"><strong>参考答案：${esc(question.answer)}</strong>${explanationHTML(question)}</div>` : "";
+    return `<div class="page-heading"><div><div class="eyebrow">${title}</div><h1>${title}</h1><p>${sessionIds.length} 道题，翻页回忆并按需查看答案。</p></div></div>
+      <div class="practice-layout"><div><article class="panel practice-card">
+        <div class="practice-toolbar"><div class="question-meta"><span class="meta-pill green">${esc(question.topic)}</span><span class="meta-pill">${typeLabel}</span><span>第 ${displayNum} 题</span></div></div>
+        <div class="question-body"><div class="question-counter">本组第 ${sessionIndex + 1} / ${sessionIds.length} 题</div>
+          <div class="question-stem">${esc(question.stem)}</div>${questionImage(question)}${options}${answer}
+          <div class="question-actions"><div class="question-actions-left">
+            <button class="icon-button" data-step="-1" aria-label="上一题" title="上一题" ${sessionIndex === 0 ? "disabled" : ""}>←</button>
+            <span class="question-index">${sessionIndex + 1} / ${sessionIds.length}</span>
+            <button class="icon-button" data-step="1" aria-label="下一题" title="下一题">→</button>
+          </div><div class="question-actions-right">
+            <button class="secondary-button" data-toggle-answer>${showAnswer ? "隐藏答案" : "显示答案"}</button>
+            <button class="primary-button" data-step="1">下一题　→</button>
+          </div></div>
+        </div></article></div><aside class="practice-side">${renderNavigator()}</aside></div>`;
+  }
+
   function renderPractice(titleOverride = "", eyebrowOverride = "") {
     const mistakesCount = questions.filter((q) => recordFor(q.id).wrong > 0 && !recordFor(q.id).mastered).length;
     const body = sessionIds.length ? renderQuestion() : `<div class="panel practice-empty"><div class="empty-state"><span class="empty-mark">⌕</span><strong>这里还没有题目</strong>${view === "bookmarks" ? "先收藏几道题，它们会出现在这里。" : "当前筛选条件下没有待复习的题目。"}<br><br><button class="secondary-button" data-clear-filter>清除筛选</button></div></div>`;
@@ -363,6 +408,10 @@
   function renderPage() {
     if (view === "overview") {
       $("#page-content").innerHTML = renderOverview();
+      return;
+    }
+    if (view === "memorizeAll" || view === "memorizeMistakes") {
+      $("#page-content").innerHTML = renderMemorization();
       return;
     }
     if (view === "mistakes" || view === "bookmarks") {
@@ -513,6 +562,15 @@
       typeFilter = "all";
       mistakesOnly = false;
       beginSession(questions.map((q) => q.id), "practice");
+      return;
+    }
+    if (target.dataset.startMemorize) {
+      beginMemorization(target.dataset.startMemorize);
+      return;
+    }
+    if (target.hasAttribute("data-toggle-answer")) {
+      showAnswer = !showAnswer;
+      renderPage();
       return;
     }
     if (target.dataset.option) {
