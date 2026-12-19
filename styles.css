@@ -169,6 +169,10 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
 .feedback.neutral { color: #6d5c27; background: #fffbee; border: 1px solid #eee5bd; }
 .feedback strong { display: block; margin-bottom: 3px; font-size: 11px; }
 .answer-explanation { color: #727b73; margin-top: 6px; }
+.answer-explanation p, .selection-comparison p, .fill-comparison { margin: 6px 0 0; overflow-wrap: anywhere; }
+.answer-explanation .error-memory { color: #853f38; }
+.selection-comparison { border-top: 1px solid #ead5d0; margin-top: 8px; padding-top: 2px; }
+.feedback { overflow-wrap: anywhere; }
 .question-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 21px; }
 .question-actions-left, .question-actions-right { display: flex; gap: 7px; align-items: center; }
 .icon-button { width: 35px; height: 35px; border: 1px solid #e3e8e1; background: white; border-radius: 5px; color: #6f7871; font-size: 15px; cursor: pointer; }

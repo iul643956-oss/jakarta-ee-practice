@@ -184,7 +184,7 @@
     sessionIndex = 0;
     selected = [];
     fillDraft = "";
-    showAnswer = false;
+    showAnswer = targetView === "memorizeAll" || targetView === "memorizeMistakes";
     fillSelfGrade = null;
     if (targetView) view = targetView;
     document.querySelectorAll(".nav-item").forEach((button) => button.classList.toggle(
@@ -245,9 +245,26 @@
     </button>`;
   }
 
-  function explanationHTML(question) {
-    const notes = [question.explanation, question.reviewNote].filter(Boolean);
-    return notes.length ? `<div class="answer-explanation">${notes.map((text) => `<p>${esc(text)}</p>`).join("")}</div>` : "";
+  function answerSource(question) {
+    return question.teacherAnswer ? "老师标准答案" : "课本变式参考答案";
+  }
+
+  function explanationHTML(question, wrong = false) {
+    return `<div class="answer-explanation"><p><b>记忆点：</b>${esc(question.explanation || "")}</p>
+      ${wrong && question.wrongExplanation ? `<p class="error-memory"><b>易错提醒：</b>${esc(question.wrongExplanation)}</p>` : ""}</div>`;
+  }
+
+  function wrongSelectionHTML(question, correctSet) {
+    const extra = selected.filter((key) => !correctSet.has(key));
+    const missing = [...correctSet].filter((key) => !selected.includes(key));
+    const describe = (keys) => keys.map((key) => {
+      const option = question.options.find((item) => item.key === key);
+      return question.type === "judge" ? key : `${key}（${option?.text || ""}）`;
+    }).join("；");
+    return `<div class="selection-comparison">
+      ${extra.length ? `<p>错选：${esc(describe(extra))}</p>` : ""}
+      ${missing.length ? `<p>${correctSet.size > 1 ? "漏选" : "应选"}：${esc(describe(missing))}</p>` : ""}
+    </div>`;
   }
 
   function renderFeedback(question) {
@@ -255,7 +272,9 @@
     if (question.type === "fill") {
       const title = fillSelfGrade === true ? "已记为掌握" : fillSelfGrade === false ? "已加入错题复习" : "参考答案";
       const cls = fillSelfGrade === true ? "good" : fillSelfGrade === false ? "bad" : "neutral";
-      return `<div class="feedback ${cls}"><strong>${title} · 参考答案</strong>${esc(question.answer)}${explanationHTML(question)}</div>`;
+      return `<div class="feedback ${cls}" role="status"><strong>${title}</strong><div>${answerSource(question)}：${esc(question.answer)}</div>
+        ${fillDraft.trim() ? `<p class="fill-comparison">你的填写：${esc(fillDraft)}</p>` : ""}
+        ${explanationHTML(question, fillSelfGrade === false)}</div>`;
     }
     if (isManual(question)) {
       const label = question.answer === "条件题" ? "条件题，按题意记录" : question.answer.includes("旧版") ? "版本相关题目，请结合课程口径复核" : "题目存在歧义，未按单一选项判分";
@@ -263,7 +282,9 @@
     }
     const correctSet = answerKeySet(question);
     const correct = selected.length === correctSet.size && selected.every((key) => correctSet.has(key));
-    return `<div class="feedback ${correct ? "good" : "bad"}"><strong>${correct ? "答对了" : "再复习一下"}</strong>参考答案：${esc(question.answer)}${explanationHTML(question)}</div>`;
+    return `<div class="feedback ${correct ? "good" : "bad"}" role="status"><strong>${correct ? "答对了" : "再复习一下"}</strong>
+      <div>${answerSource(question)}：${esc(question.answer)}</div>
+      ${correct ? "" : wrongSelectionHTML(question, correctSet)}${explanationHTML(question, !correct)}</div>`;
   }
 
   function renderQuestionBody(question) {
@@ -332,7 +353,7 @@
     const options = question.options?.length
       ? `<div class="options-list memorize-options">${question.options.map((option) => `<div class="option-button memorize-option ${showAnswer && answerKeySet(question).has(option.key) ? "correct" : ""}"><span class="option-key">${esc(option.key)}</span><span class="option-text">${esc(option.text)}</span></div>`).join("")}</div>`
       : "";
-    const answer = showAnswer ? `<div class="feedback neutral memorize-feedback"><strong>参考答案：${esc(question.answer)}</strong>${explanationHTML(question)}</div>` : "";
+    const answer = showAnswer ? `<div class="feedback neutral memorize-feedback"><strong>${answerSource(question)}：${esc(question.answer)}</strong>${explanationHTML(question, true)}</div>` : "";
     return `<div class="page-heading"><div><div class="eyebrow">${title}</div><h1>${title}</h1><p>${sessionIds.length} 道题，翻页回忆并按需查看答案。</p></div></div>
       <div class="practice-layout"><div><article class="panel practice-card">
         <div class="practice-toolbar"><div class="question-meta"><span class="meta-pill green">${esc(question.topic)}</span><span class="meta-pill">${typeLabel}</span><span>第 ${displayNum} 题</span></div></div>
@@ -521,7 +542,7 @@
     sessionIndex = next;
     selected = [];
     fillDraft = "";
-    showAnswer = false;
+    showAnswer = view === "memorizeAll" || view === "memorizeMistakes";
     fillSelfGrade = null;
     renderPage();
   }
@@ -600,7 +621,7 @@
       sessionIndex = Number(target.dataset.jump);
       selected = [];
       fillDraft = "";
-      showAnswer = false;
+      showAnswer = view === "memorizeAll" || view === "memorizeMistakes";
       fillSelfGrade = null;
       renderPage();
       return;
