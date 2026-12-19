@@ -17,6 +17,7 @@
   let fillSelfGrade = null;
   let reviewMode = "all";
   let toastTimer;
+  let advanceTimer;
 
   const $ = (selector, root = document) => root.querySelector(selector);
   const esc = (value) =>
@@ -36,9 +37,10 @@
         attempts: saved.attempts || 0,
         correct: saved.correct || 0,
         startedAt: saved.startedAt || new Date().toISOString(),
+        autoAdvance: saved.autoAdvance === true,
       };
     } catch {
-      return { records: {}, bookmarks: [], attempts: 0, correct: 0, startedAt: new Date().toISOString() };
+      return { records: {}, bookmarks: [], attempts: 0, correct: 0, startedAt: new Date().toISOString(), autoAdvance: false };
     }
   }
 
@@ -184,6 +186,13 @@
   }
 
   function beginSession(ids, targetView = "practice") {
+    if (state.autoAdvance && targetView !== "memorizeAll" && targetView !== "memorizeMistakes") {
+      ids = questions.map((q) => q.id);
+      targetView = "practice";
+      topicFilter = "";
+      typeFilter = "all";
+      mistakesOnly = false;
+    }
     sessionIds = [...ids];
     sessionIndex = 0;
     selected = [];
@@ -313,6 +322,7 @@
         <button class="bookmark-button ${bookmarked ? "saved" : ""}" data-bookmark="${question.id}" title="${bookmarked ? "取消收藏" : "收藏题目"}" aria-label="${bookmarked ? "取消收藏" : "收藏题目"}">${bookmarked ? "★" : "☆"}</button>
       </div>
       <div class="question-body">
+        <label class="check-line auto-advance-control"><input type="checkbox" role="switch" data-auto-advance ${state.autoAdvance ? "checked" : ""}>自动下一题（答错回全题第 1 题）</label>
         <div class="question-counter">本组第 ${sessionIndex + 1} / ${sessionIds.length} 题</div>
         <div class="question-stem">${esc(question.stem)}</div>
         ${questionImage(question)}
@@ -431,6 +441,7 @@
   }
 
   function renderPage() {
+    clearTimeout(advanceTimer);
     if (view === "overview") {
       $("#page-content").innerHTML = renderOverview();
       return;
@@ -457,7 +468,7 @@
       return;
     }
     sessionIds = filteredIds();
-    sessionIndex = Math.min(sessionIndex, Math.max(0, sessionIds.length - 1));
+    sessionIndex = Math.min(sessionIndex, sessionIds.length);
     $("#page-content").innerHTML = renderPractice();
   }
 
@@ -472,7 +483,7 @@
 
   function submitAnswer() {
     const question = currentQuestion();
-    if (!question) return;
+    if (!question || showAnswer) return;
     if (question.type === "fill") {
       fillDraft = $("#fill-answer")?.value.trim() || "";
       if (!fillDraft) {
@@ -509,11 +520,12 @@
     state.records[question.id] = record;
     saveState();
     renderPage();
+    if (!manual) scheduleAdvance(question, correct);
   }
 
   function gradeFill(correct) {
     const question = currentQuestion();
-    if (!question) return;
+    if (!question || !showAnswer || fillSelfGrade !== null) return;
     fillSelfGrade = correct;
     const record = recordFor(question.id);
     state.attempts += 1;
@@ -532,6 +544,28 @@
     state.records[question.id] = record;
     saveState();
     renderPage();
+    scheduleAdvance(question, correct);
+  }
+
+  function scheduleAdvance(question, correct) {
+    if (!state.autoAdvance) return;
+    clearTimeout(advanceTimer);
+    const next = correct ? questions.findIndex((q) => q.id === question.id) + 1 : 0;
+    advanceTimer = setTimeout(() => {
+      advanceTimer = undefined;
+      topicFilter = "";
+      typeFilter = "all";
+      mistakesOnly = false;
+      view = "practice";
+      sessionIds = questions.map((q) => q.id);
+      sessionIndex = next;
+      selected = [];
+      fillDraft = "";
+      showAnswer = false;
+      fillSelfGrade = null;
+      renderPage();
+      if (!correct) toast("答错了，已回到全部题库第 1 题");
+    }, correct ? 550 : 1200);
   }
 
   function move(delta) {
@@ -679,6 +713,18 @@
   }
 
   document.addEventListener("click", handleClick);
+  document.addEventListener("change", (event) => {
+    if (!event.target.matches("[data-auto-advance]")) return;
+    const currentId = currentQuestion()?.id;
+    state.autoAdvance = event.target.checked;
+    clearTimeout(advanceTimer);
+    saveState();
+    if (state.autoAdvance) {
+      beginSession(questions.map((q) => q.id), "practice");
+      sessionIndex = Math.max(0, questions.findIndex((q) => q.id === currentId));
+      renderPage();
+    }
+  });
   document.addEventListener("input", (event) => {
     if (event.target.id === "fill-answer") fillDraft = event.target.value;
   });

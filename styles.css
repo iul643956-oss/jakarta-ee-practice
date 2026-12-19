@@ -173,6 +173,8 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
 .answer-explanation .error-memory { color: #853f38; }
 .selection-comparison { border-top: 1px solid #ead5d0; margin-top: 8px; padding-top: 2px; }
 .feedback { overflow-wrap: anywhere; }
+.auto-advance-control { margin: 0 0 16px; color: #45594b; }
+.auto-advance-control input { accent-color: var(--green); flex-shrink: 0; }
 .question-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 21px; }
 .question-actions-left, .question-actions-right { display: flex; gap: 7px; align-items: center; }
 .icon-button { width: 35px; height: 35px; border: 1px solid #e3e8e1; background: white; border-radius: 5px; color: #6f7871; font-size: 15px; cursor: pointer; }
