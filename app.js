@@ -18,6 +18,7 @@
   let reviewMode = "all";
   let toastTimer;
   let advanceTimer;
+  let autoGradeTimer;
 
   const $ = (selector, root = document) => root.querySelector(selector);
   const esc = (value) =>
@@ -442,6 +443,7 @@
 
   function renderPage() {
     clearTimeout(advanceTimer);
+    clearTimeout(autoGradeTimer);
     if (view === "overview") {
       $("#page-content").innerHTML = renderOverview();
       return;
@@ -635,12 +637,23 @@
     if (target.dataset.option) {
       const question = currentQuestion();
       if (!question || showAnswer) return;
+      clearTimeout(autoGradeTimer);
       if (question.answer.includes("、")) {
         selected = selected.includes(target.dataset.option)
           ? selected.filter((key) => key !== target.dataset.option)
           : [...selected, target.dataset.option].sort();
       } else selected = [target.dataset.option];
       renderPage();
+      if (state.autoAdvance) {
+        if (!question.answer.includes("、")) {
+          submitAnswer();
+        } else if (selected.length) {
+          autoGradeTimer = setTimeout(() => {
+            autoGradeTimer = undefined;
+            submitAnswer();
+          }, 450);
+        }
+      }
       return;
     }
     if (target.hasAttribute("data-submit")) {
@@ -716,13 +729,17 @@
   document.addEventListener("change", (event) => {
     if (!event.target.matches("[data-auto-advance]")) return;
     const currentId = currentQuestion()?.id;
+    const pendingSelection = showAnswer ? [] : [...selected];
     state.autoAdvance = event.target.checked;
     clearTimeout(advanceTimer);
+    clearTimeout(autoGradeTimer);
     saveState();
     if (state.autoAdvance) {
       beginSession(questions.map((q) => q.id), "practice");
       sessionIndex = Math.max(0, questions.findIndex((q) => q.id === currentId));
+      selected = pendingSelection;
       renderPage();
+      if (selected.length) submitAnswer();
     }
   });
   document.addEventListener("input", (event) => {
