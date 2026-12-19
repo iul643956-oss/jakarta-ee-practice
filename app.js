@@ -94,6 +94,10 @@
   function setView(next) {
     view = next;
     listView = next;
+    selected = [];
+    fillDraft = "";
+    showAnswer = false;
+    fillSelfGrade = null;
     if (next !== "topic") topicFilter = "";
     typeFilter = "all";
     mistakesOnly = false;
